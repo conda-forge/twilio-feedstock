@@ -1,5 +1,5 @@
 {% set name = "twilio" %}
-{% set version = "9.13.0" %}
+{% set version = "9.13.1" %}
 
 package:
   name: {{ name }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 3d110011db53354b7fe8480b469db0d4fcf082fafb73b50820c7d7d6e1c9dac1
+  sha256: e66edcd31e6ac4cdb5c9e7af8325fcf661c5401bdddfba875d7e5b8042a611c4
 
 build:
   number: 0
